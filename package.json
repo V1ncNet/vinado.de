@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "test:e2e": "npm --prefix e2e test --"
+    "test:e2e": "npm --prefix e2e test --",
+    "check:overrides": "node .github/scripts/check-overrides.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
